@@ -11,6 +11,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.web.server.ServerWebExchange;
 import org.springframework.web.server.ResponseStatusException;
 
+//logic for global error handling in the API Gateway, ensuring that all exceptions are logged and appropriate HTTP responses are returned to clients.
 @SpringBootApplication
 public class ApiGatewayApplication {
     private static final Logger logger = LoggerFactory.getLogger(ApiGatewayApplication.class);

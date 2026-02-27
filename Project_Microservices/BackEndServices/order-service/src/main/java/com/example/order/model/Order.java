@@ -6,7 +6,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import java.math.BigDecimal;
-
+//Entity class representing an Order, with fields for id, customer name, and total amount. It uses JPA annotations to define the database table and primary key generation strategy.
 @Entity
 @Table(name = "orders")
 public class Order {

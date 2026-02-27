@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+//Controller for managing inventory items, providing endpoints to list and create inventory items. It interacts with the InventoryRepository to perform database operations.
 @RestController
 @RequestMapping("/inventory")
 public class InventoryController {
